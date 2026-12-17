@@ -1,222 +1,348 @@
-﻿<div align="center">
-
 # 🟠 AetherPanel
 
 ### Minecraft Server Management Panel
 
-**A modern web panel for managing Minecraft servers from one place.**
+**A modern, self-hosted platform for managing Minecraft servers, nodes, users, and infrastructure from one centralized dashboard.**
 
-![Version](https://img.shields.io/badge/version-1.0.0-orange?style=for-the-badge)
-![Author](https://img.shields.io/badge/author-AetherPanel-black?style=for-the-badge)
+<div align="center">
+
+![Version](https://img.shields.io/badge/version-1.0.1-orange?style=for-the-badge)
+![License](https://img.shields.io/badge/license-Proprietary-red?style=for-the-badge)
 ![Runtime](https://img.shields.io/badge/Node.js-Required-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Database](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Status](https://img.shields.io/badge/status-Active-success?style=for-the-badge)
 
 </div>
 
 ---
 
-## 📖 About
+## 📖 About AetherPanel
 
-**AetherPanel v1.0.1** is a web-based Minecraft server management panel developed by **AetherPanel**. It brings common server administration tasks into a single interface, with a backend designed to communicate with remote nodes for server operations.
+**AetherPanel** is a modern Minecraft server management platform developed by **AetherPanel Labs**.
 
-The project uses Node.js, Express, EJS, SQLite, and Socket.IO to provide its web application, data storage, and real-time communication components.
+Designed around a centralized panel and remote-node architecture, AetherPanel provides a unified environment for managing Minecraft server instances, monitoring resources, handling server files, viewing live console output, and managing user access.
 
-> **Project:** AetherPanel  
-> **Version:** `v1.0.1`  
-> **Author:** AetherPanel  
-> **Type:** Minecraft Server Management Panel
+Built using Node.js, Express, EJS, SQLite, and Socket.IO, the platform combines server administration and infrastructure management into a single web-based interface.
+
+**Project Information**
+
+| Property | Details |
+|---|---|
+| Project | AetherPanel |
+| Developer | AetherPanel Labs |
+| Current Version | `v1.0.1` |
+| Category | Minecraft Server Management |
+| Backend | Node.js |
+| Database | SQLite |
+| Architecture | Panel + Remote Node |
+| License | Proprietary |
 
 ## ✨ Features
 
-Features represented in the current application code include:
+### 🖥️ Server Management
+- Centralized Minecraft server management.
+- Server configuration and resource allocation.
+- Server status and operational controls.
+- Support definitions for multiple Minecraft server software distributions.
 
-- 🖥️ **Server management** — manage server records, configuration, resource allocations, and status.
-- 🌐 **Remote-node architecture** — server actions and server file operations are designed to be handled by remote node agents.
-- 🎮 **Multiple server software options** — includes support definitions for Vanilla, Paper, Purpur, Spigot, CraftBukkit, Fabric, Forge, Quilt, Velocity, BungeeCord, and Waterfall.
-- 📦 **Minecraft version and build lookup** — fetches available versions/build information from supported upstream APIs where implemented.
-- 📟 **Live console and logs** — Socket.IO-based real-time communication and server log handling.
-- 📊 **Resource monitoring** — server statistics and live-stat update components.
-- 📁 **File and backup management** — database structures and application components for server files, backups, and file activity.
-- 👥 **User accounts and roles** — user records, roles, profiles, and account status.
-- 🔐 **Session-based authentication** — Express sessions, password hashing, and authenticated Socket.IO connections.
-- 🧑‍🤝‍🧑 **Sub-user permissions** — support structures for assigning permissions to additional users on a server.
-- 🔔 **Notifications** — user notifications, read status, and notification preferences.
-- ⚙️ **Panel settings** — persistent settings stored in SQLite.
-- 🧾 **Application logging** — console and file logging, including request error logging.
+### 🌐 Remote Node Infrastructure
+- Remote node agent architecture.
+- Panel-to-node communication.
+- Remote server operation handling.
+- Node connectivity and management components.
 
-*The availability of an individual feature depends on the complete project files and any required remote node agent configuration.*
+### 🎮 Minecraft Software Support
+
+The application includes support definitions for:
+
+- Vanilla
+- Paper
+- Purpur
+- Spigot
+- CraftBukkit
+- Fabric
+- Forge
+- Quilt
+- Velocity
+- BungeeCord
+- Waterfall
+
+### 📟 Console & Monitoring
+- Real-time console communication using Socket.IO.
+- Server log handling.
+- Resource statistics.
+- Live-stat update components.
+- Application-level logging.
+
+### 📁 File & Backup Management
+- Server file management components.
+- Backup data structures.
+- File activity tracking.
+- Archive handling utilities.
+
+### 👥 User Management
+- User accounts and profiles.
+- Role-based access structures.
+- Sub-user permissions.
+- Account status management.
+- User notifications and preferences.
+
+### 🔐 Security & Authentication
+- Session-based authentication.
+- Password hashing.
+- Authenticated Socket.IO connections.
+- Protected application routes.
+- Configurable session secrets.
+
+### ⚙️ Application Configuration
+- Persistent SQLite settings.
+- Configurable server directories.
+- Logging and error tracking.
+- External Minecraft software/version API integrations.
+
+*Feature availability depends on the relevant implementation, configuration, and remote node agent.*
 
 ## 🧰 Technology Stack
 
 | Component | Technology |
-| --- | --- |
-| Backend | Node.js |
-| Web framework | Express |
-| Templates | EJS |
+|---|---|
+| Runtime | Node.js |
+| Backend Framework | Express.js |
+| Template Engine | EJS |
 | Database | SQLite |
-| Real-time communication | Socket.IO |
-| Authentication utilities | express-session, bcryptjs |
-| Upload handling | Multer |
-| Archive handling | Archiver, Unzipper |
-| HTTP requests | Axios |
-| Minecraft data parsing | prismarine-nbt |
+| Real-time Communication | Socket.IO |
+| Authentication | Express Session, bcryptjs |
+| File Uploads | Multer |
+| Archive Management | Archiver, Unzipper |
+| HTTP Client | Axios |
+| Minecraft Data | prismarine-nbt |
 
-## 📋 Requirements
+## 📋 System Requirements
 
-Before installing, prepare:
+Before installing AetherPanel, ensure your environment includes:
 
-- A supported Node.js LTS release
-- npm (included with Node.js)
-- The complete AetherPanel project files
-- The project's required npm dependencies
-- A configured remote node agent for server operations
-- Network access for the Minecraft software/version APIs you use
+- A supported Node.js LTS release.
+- npm package manager.
+- Linux server environment recommended.
+- Complete AetherPanel application files.
+- Required npm dependencies.
+- Configured remote node agent.
+- Network connectivity for supported external APIs.
 
-Use a Linux server for a typical hosted deployment. Confirm the project's Node.js and operating-system compatibility before putting it into production.
+For production deployments, use a properly configured Linux server with sufficient CPU, RAM, and storage for your expected workload.
 
 ## 🚀 Installation
 
-### 1. Get the project
-
-Clone your repository, or upload and extract the project files to your server.
+### 1. Clone the Repository
 
 ```bash
 git clone YOUR_REPOSITORY_URL
 cd YOUR_PROJECT_DIRECTORY
 ```
 
-Replace the example repository URL and directory with your actual values.
+Replace the example values with your actual repository URL and project directory.
 
-### 2. Install dependencies
-
-If the project includes a `package.json`, run:
+### 2. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 3. Configure the environment
+### 3. Configure Environment Variables
 
-Set the environment variables supported by the application as needed:
+Configure the environment variables supported by your installation.
 
-| Variable | Purpose | Default / behavior |
-| --- | --- | --- |
-| `PORT` | Web panel listening port | `3000` |
-| `SESSION_SECRET` | Secret used to sign sessions | A local secret is generated if this is not set |
-| `SERVERS_DIR` | Optional server-files directory override | Defaults to `daemon/servers` relative to the application directory |
+| Variable | Description | Default |
+|---|---|---|
+| `PORT` | Web application port | `3000` |
+| `SESSION_SECRET` | Session signing secret | Locally generated if unset |
+| `SERVERS_DIR` | Server storage directory | `daemon/servers` |
 
-For production, set a strong, private `SESSION_SECRET` and keep environment files and secrets out of Git. Configure the remote node agent and its connectivity according to your deployment.
+**Production recommendation:** Always configure a strong, private `SESSION_SECRET`. Never publish credentials, environment files, or private configuration.
 
-### 4. Start the panel
+### 4. Start AetherPanel
 
-Use the start script defined in the project's `package.json`. If the project defines a `start` script, the usual command is:
+If the project defines a start script:
 
 ```bash
 npm start
 ```
 
-If no start script is configured, check the project instructions and entry-point files before starting it directly.
+Otherwise, use the entry point and startup instructions defined by the project.
 
-### 5. Open the panel
+### 5. Access the Dashboard
 
-When the application starts successfully, open the server address and port in your browser:
+Open the following address in your browser:
 
 ```text
 http://YOUR_SERVER_IP:3000
 ```
 
-If you configured a different `PORT`, use that port instead. For public deployment, configure HTTPS through a properly secured reverse proxy.
+If you configured a different port, replace `3000` accordingly.
+
+For public deployments, configure HTTPS through a secure reverse proxy.
 
 ## 🔗 Remote Node Architecture
 
-AetherPanel's application code indicates a **remote-node-oriented architecture**. The web panel stores management data and communicates with remote node components for server operations.
+AetherPanel uses a panel-and-node-oriented architecture.
 
-Before using the panel to manage live servers:
+The central application handles the management interface and application data, while remote node components are responsible for supported server operations.
 
-1. Set up the required node agent using the matching project files and instructions.
-2. Configure node connectivity and any required credentials.
-3. Verify that the panel can communicate with the node.
-4. Test server creation, start/stop actions, console output, and file operations with a disposable test server.
-5. Confirm firewall rules and restrict node-management endpoints to trusted systems.
+**Basic architecture:**
 
-The panel alone may not be sufficient to run Minecraft servers if the remote node agent is missing or unconfigured.
+```text
+             AETHERPANEL
+          Central Web Panel
+                  |
+                  |
+           Panel Backend
+                  |
+          Node Communication
+                  |
+          +-------+-------+
+          |               |
+       Node 01          Node 02
+          |               |
+      Minecraft        Minecraft
+       Servers          Servers
+```
 
-## 🔒 Security Checklist
+Before deploying production servers:
+
+1. Install the matching remote node agent.
+2. Configure node credentials and connectivity.
+3. Verify panel-to-node communication.
+4. Test server creation and operational controls.
+5. Verify console, file, and statistics communication.
+6. Configure firewall restrictions and secure management endpoints.
+
+The panel may require a separately configured node agent to perform actual server operations.
+
+## 🔒 Security Recommendations
 
 Before exposing AetherPanel to the internet:
 
-- [ ] Review the initial administrator-account creation logic in the application code. The current code includes a bootstrap account with username `admin` and password `admin123`; change or remove these defaults before deployment and never leave them active on a public server.
-- [ ] Use unique, strong passwords for all accounts.
-- [ ] Set a strong `SESSION_SECRET` and protect it from disclosure.
-- [ ] Serve the panel over HTTPS.
-- [ ] Keep Node.js and npm dependencies updated.
-- [ ] Restrict remote-node access and management ports with a firewall.
-- [ ] Protect database files, backups, logs, uploads, and environment secrets.
-- [ ] Back up the SQLite database and server data before upgrades.
-- [ ] Test permissions and administrative actions before inviting users.
+- [ ] Change or remove any default administrator credentials.
+- [ ] Use strong and unique account passwords.
+- [ ] Configure a secure `SESSION_SECRET`.
+- [ ] Enable HTTPS.
+- [ ] Keep Node.js and dependencies updated.
+- [ ] Restrict node-management ports using firewall rules.
+- [ ] Protect database files and backups.
+- [ ] Keep environment variables and credentials private.
+- [ ] Regularly back up server data.
+- [ ] Review user permissions and administrative access.
+- [ ] Test deployment security before inviting users.
 
-## 🗂️ Data and Configuration
+**Important:** Never deploy a publicly accessible installation with default administrator credentials.
 
-The application code defines an SQLite database at `database.db` in the application directory and writes application logs to `logs/latest.log`. The server-files directory defaults to `daemon/servers`, but it can be overridden with `SERVERS_DIR`.
+## 🗂️ Data & Storage
 
-Do not commit runtime databases, logs, uploaded files, credentials, session secrets, or private server data to a public repository.
+AetherPanel uses SQLite for application data storage.
+
+| Resource | Location |
+|---|---|
+| Database | `database.db` |
+| Application Logs | `logs/latest.log` |
+| Default Server Directory | `daemon/servers` |
+| Custom Server Directory | `SERVERS_DIR` |
+
+Actual paths may differ depending on your deployment configuration.
+
+Runtime databases, logs, uploaded files, credentials, and private server data should not be committed to a public repository.
 
 ## 🛠️ Troubleshooting
 
-**The panel does not start**
-- Confirm Node.js and npm are installed.
-- Run `npm install` and check the terminal output for missing dependencies.
-- Confirm the configured port is available.
-- Review the application logs and terminal errors.
+**Panel fails to start**
 
-**Minecraft server actions do not work**
-- Confirm the remote node agent is installed and running.
-- Verify node configuration, network access, and firewall rules.
-- Check the panel and node logs for connection or permission errors.
+- Verify Node.js and npm installation.
+- Run `npm install`.
+- Check whether the configured port is available.
+- Review terminal output and application logs.
 
-**Live console or statistics are unavailable**
-- Confirm the browser can connect to the panel over Socket.IO.
-- Check reverse-proxy WebSocket support and network/firewall rules.
-- Confirm the remote node is reporting logs and statistics.
+**Node connection issues**
 
-**Minecraft versions cannot be loaded**
-- Check outbound network access and availability of the upstream software APIs.
-- Review the application logs for request errors.
+- Verify that the remote node agent is running.
+- Check node credentials and configuration.
+- Review firewall rules and network connectivity.
+
+**Live console not working**
+
+- Verify Socket.IO connectivity.
+- Check reverse-proxy WebSocket configuration.
+- Review node communication and application logs.
+
+**Minecraft software versions unavailable**
+
+- Verify outbound network access.
+- Check the availability of upstream APIs.
+- Review application request errors.
 
 ## 🗺️ Roadmap
 
-Potential areas for future releases:
+Potential improvements for future releases:
 
-- Improved installation and node-setup documentation
-- More detailed health checks for remote nodes
-- Expanded monitoring and operational diagnostics
-- Additional deployment and backup guidance
+- Enhanced node health monitoring.
+- Improved installation automation.
+- Expanded server monitoring.
+- Additional infrastructure integrations.
+- Advanced backup management.
+- Improved deployment diagnostics.
+- Expanded administrative capabilities.
 
-*Roadmap items are suggestions and are not promises of features in a particular release.*
+*Roadmap items are not guaranteed release commitments.*
 
-## 🤝 Contributing
+## 🤝 Contributions
 
-Contributions, bug reports, and suggestions are welcome. Before submitting a change:
+AetherPanel is maintained by AetherPanel Labs.
 
-1. Describe the problem or proposed improvement.
-2. Test changes in a non-production environment.
-3. Avoid including secrets, credentials, database files, or private server data.
-4. Include clear reproduction steps for bug reports.
+External contributions, suggestions, and bug reports must comply with the project's proprietary licensing terms.
 
-## 📜 License
+Submitting a contribution does not automatically grant permission to redistribute the Software or create unauthorized derivative distributions.
 
-No license was specified in the supplied application source. Until a license is added to the repository, do not assume that the project is open source or that redistribution and modification are permitted. Add a `LICENSE` file with the license chosen by AetherPanel.
+## 📜 License & Copyright
 
-## 👨‍💻 Author
+**AetherPanel is proprietary software owned by AetherPanel Labs and/or its respective copyright holders.**
 
-**AetherPanel**  
+Copyright © 2026 AetherPanel Labs. All Rights Reserved.
+
+This repository is governed by the **AetherPanel Proprietary Software License** provided in the `LICENSE` file.
+
+Unless expressly authorized in writing or otherwise permitted by applicable law, the following activities are prohibited:
+
+- Unauthorized source code modification.
+- Redistribution or republishing.
+- Rebranding or misrepresentation.
+- Unauthorized commercial exploitation.
+- Unauthorized derivative works.
+- False ownership or authorship claims.
+
+Public repository availability does not constitute permission to use, modify, or redistribute the Software.
+
+See the [`LICENSE`](LICENSE) file for the complete licensing terms.
+
+---
+
+## 👨‍💻 Developer
+
+**AetherPanel Labs**
+
+Creator & Maintainer of AetherPanel.
+
 **Project:** AetherPanel  
-**Release:** `v1.0.0`
+**Release:** `v1.0.1`  
+**Copyright:** © 2026 AetherPanel Labs
 
 ---
 
 <div align="center">
 
-**AetherPanel — Minecraft server management, organized.**
+### AETHERPANEL
+
+**Powering Minecraft Infrastructure.**
+
+*Built for server management. Designed for control.*
+
+**© 2026 AetherPanel Labs. All Rights Reserved.**
 
 </div>
