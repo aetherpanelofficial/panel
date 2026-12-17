@@ -325,13 +325,13 @@ See the [`LICENSE`](LICENSE) file for the complete licensing terms.
 
 ## 👨‍💻 Developer
 
-**AetherPanel Labs**
+**ZenseiBabe**
 
 Creator & Maintainer of AetherPanel.
 
 **Project:** AetherPanel  
-**Release:** `v1.0.1`  
-**Copyright:** © 2026 AetherPanel Labs
+**Release:** `v1.0.0`  
+**Copyright:** © 2026 AetherPanel
 
 ---
 
